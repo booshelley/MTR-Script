@@ -1,0 +1,13 @@
+# No external Python dependencies required
+# This script uses only standard library modules:
+# - subprocess
+# - json
+# - sys
+# - os
+# - re
+# - typing
+
+# System requirement:
+# - mtr must be installed on the system
+#   macOS: brew install mtr
+#   Linux: apt-get install mtr or yum install mtr
